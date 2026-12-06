@@ -11,10 +11,10 @@
       "count": 9,
       "publish_ts": "2026-10-22T17:55:09+00:00",
       "title": "Тест. меньше половины% прошедших ошибаются в этих вопросах. Сможете взять 8 из 9? №1",
-      "answers_count": 6456,
-      "correct_rate": 0.7543,
+      "answers_count": 6554,
+      "correct_rate": 0.7545,
       "wrong_pct": 25,
-      "metrics_ts": "2026-12-05T21:15:46+00:00"
+      "metrics_ts": "2026-12-06T21:20:31+00:00"
     },
     {
       "survey_id": "6adb9f68bf4fde243f07e958",
@@ -27,10 +27,10 @@
       "publish_ts": "2026-10-23T17:55:19+00:00",
       "title": "Вы настоящий знаток картин, если угадаете 8/10 шедевров по фрагменту. Выпуск №1",
       "theme": "картины из школьной программы",
-      "answers_count": 630,
-      "correct_rate": 0.7437,
+      "answers_count": 640,
+      "correct_rate": 0.7445,
       "wrong_pct": 26,
-      "metrics_ts": "2026-12-05T21:15:48+00:00"
+      "metrics_ts": "2026-12-06T21:20:33+00:00"
     },
     {
       "survey_id": "6adcdd1270ad374142647d9c",
@@ -45,7 +45,7 @@
       "answers_count": 4,
       "correct_rate": 0.5833,
       "wrong_pct": 42,
-      "metrics_ts": "2026-12-05T21:15:49+00:00"
+      "metrics_ts": "2026-12-06T21:20:34+00:00"
     },
     {
       "survey_id": "6ade35e9bf4fde628007e984",
@@ -60,7 +60,7 @@
       "answers_count": 1,
       "correct_rate": 0.8571,
       "wrong_pct": 14,
-      "metrics_ts": "2026-12-05T21:15:50+00:00"
+      "metrics_ts": "2026-12-06T21:20:34+00:00"
     },
     {
       "survey_id": "6adfa604bf4fde0b61fc249d",
@@ -76,7 +76,7 @@
       "answers_count": 0,
       "correct_rate": 0.0,
       "wrong_pct": 100,
-      "metrics_ts": "2026-12-05T21:15:50+00:00"
+      "metrics_ts": "2026-12-06T21:20:35+00:00"
     },
     {
       "survey_id": "6ae0ef85bf4fde2b44fc2491",
@@ -91,7 +91,7 @@
       "answers_count": 2,
       "correct_rate": 0.65,
       "wrong_pct": 35,
-      "metrics_ts": "2026-12-05T21:15:51+00:00"
+      "metrics_ts": "2026-12-06T21:20:35+00:00"
     },
     {
       "survey_id": "6ae395dcbf4fde6f67fc2518",
@@ -106,7 +106,7 @@
       "answers_count": 0,
       "correct_rate": 0.0,
       "wrong_pct": 100,
-      "metrics_ts": "2026-12-05T21:15:52+00:00"
+      "metrics_ts": "2026-12-06T21:20:36+00:00"
     },
     {
       "survey_id": "6ae62820bf4fde238559e0f4",
@@ -122,7 +122,7 @@
       "answers_count": 0,
       "correct_rate": 0.0,
       "wrong_pct": 100,
-      "metrics_ts": "2026-12-05T21:15:52+00:00"
+      "metrics_ts": "2026-12-06T21:20:36+00:00"
     },
     {
       "survey_id": "6ae7839abf4fde435559e0fc",
@@ -137,7 +137,7 @@
       "answers_count": 0,
       "correct_rate": 0.0,
       "wrong_pct": 100,
-      "metrics_ts": "2026-12-05T21:15:53+00:00"
+      "metrics_ts": "2026-12-06T21:20:37+00:00"
     },
     {
       "survey_id": "6ae90b3770ad37187043841e",
@@ -152,7 +152,7 @@
       "answers_count": 2,
       "correct_rate": 0.8333,
       "wrong_pct": 17,
-      "metrics_ts": "2026-12-05T21:15:54+00:00"
+      "metrics_ts": "2026-12-06T21:20:37+00:00"
     },
     {
       "survey_id": "6aea3e2bbf4fde2e00d157ed",
@@ -168,10 +168,10 @@
       "mixed": true,
       "photo_count": 1,
       "text_count": 14,
-      "answers_count": 16314,
-      "correct_rate": 0.7184,
+      "answers_count": 16362,
+      "correct_rate": 0.7185,
       "wrong_pct": 28,
-      "metrics_ts": "2026-12-05T21:17:06+00:00"
+      "metrics_ts": "2026-12-06T21:21:45+00:00"
     },
     {
       "survey_id": "6aeb93f933edce0028ba5db3",
@@ -186,7 +186,7 @@
       "answers_count": 1,
       "correct_rate": 0.5714,
       "wrong_pct": 43,
-      "metrics_ts": "2026-12-05T21:17:07+00:00"
+      "metrics_ts": "2026-12-06T21:21:45+00:00"
     },
     {
       "survey_id": "6aece7a0bf4fde081d866979",
@@ -201,7 +201,7 @@
       "answers_count": 2,
       "correct_rate": 0.5,
       "wrong_pct": 50,
-      "metrics_ts": "2026-12-05T21:17:07+00:00"
+      "metrics_ts": "2026-12-06T21:21:46+00:00"
     },
     {
       "survey_id": "6aee307db6fc051e8e65fd1e",
@@ -216,7 +216,7 @@
       "answers_count": 1,
       "correct_rate": 0.6,
       "wrong_pct": 40,
-      "metrics_ts": "2026-12-05T21:17:08+00:00"
+      "metrics_ts": "2026-12-06T21:21:46+00:00"
     },
     {
       "survey_id": "6aef66e4ff84652a25900baa",
@@ -231,7 +231,7 @@
       "answers_count": 0,
       "correct_rate": 0.0,
       "wrong_pct": 100,
-      "metrics_ts": "2026-12-05T21:17:09+00:00"
+      "metrics_ts": "2026-12-06T21:21:47+00:00"
     },
     {
       "survey_id": "6af0bc63ff84653b76900baf",
@@ -246,7 +246,7 @@
       "answers_count": 1,
       "correct_rate": 0.75,
       "wrong_pct": 25,
-      "metrics_ts": "2026-12-05T21:17:09+00:00"
+      "metrics_ts": "2026-12-06T21:21:48+00:00"
     },
     {
       "survey_id": "6af24fa470ad374fbcbd509c",
@@ -261,7 +261,7 @@
       "answers_count": 0,
       "correct_rate": 0.0,
       "wrong_pct": 100,
-      "metrics_ts": "2026-12-05T21:17:10+00:00"
+      "metrics_ts": "2026-12-06T21:21:48+00:00"
     },
     {
       "survey_id": "6af37cc6bf4fde5c1a33df61",
@@ -276,7 +276,7 @@
       "answers_count": 0,
       "correct_rate": 0.0,
       "wrong_pct": 100,
-      "metrics_ts": "2026-12-05T21:17:11+00:00"
+      "metrics_ts": "2026-12-06T21:21:49+00:00"
     },
     {
       "survey_id": "6af4ca44ff846576908fe836",
@@ -291,7 +291,7 @@
       "answers_count": 0,
       "correct_rate": 0.0,
       "wrong_pct": 100,
-      "metrics_ts": "2026-12-05T21:17:11+00:00"
+      "metrics_ts": "2026-12-06T21:21:49+00:00"
     },
     {
       "survey_id": "6af772a6bf4fde16cbfae49a",
@@ -307,7 +307,7 @@
       "answers_count": 0,
       "correct_rate": 0.0,
       "wrong_pct": 100,
-      "metrics_ts": "2026-12-05T21:17:12+00:00"
+      "metrics_ts": "2026-12-06T21:21:50+00:00"
     },
     {
       "survey_id": "6af8ad5970ad372e544f2572",
@@ -323,10 +323,10 @@
       "mixed": true,
       "photo_count": 14,
       "text_count": 16,
-      "answers_count": 2663,
+      "answers_count": 2667,
       "correct_rate": 0.7667,
       "wrong_pct": 23,
-      "metrics_ts": "2026-12-05T21:17:24+00:00"
+      "metrics_ts": "2026-12-06T21:22:00+00:00"
     },
     {
       "survey_id": "6afa05b2a9feda46155f828f",
@@ -342,7 +342,7 @@
       "answers_count": 0,
       "correct_rate": 0.0,
       "wrong_pct": 100,
-      "metrics_ts": "2026-12-05T21:17:25+00:00"
+      "metrics_ts": "2026-12-06T21:22:01+00:00"
     },
     {
       "survey_id": "6afb88daff8465060cc3d605",
@@ -361,10 +361,10 @@
       "mixed": true,
       "photo_count": 1,
       "text_count": 14,
-      "answers_count": 4592,
-      "correct_rate": 0.8426,
+      "answers_count": 4653,
+      "correct_rate": 0.8427,
       "wrong_pct": 16,
-      "metrics_ts": "2026-12-05T21:17:42+00:00"
+      "metrics_ts": "2026-12-06T21:22:18+00:00"
     },
     {
       "survey_id": "6afe14f2bf4fde00275ceda1",
@@ -380,7 +380,7 @@
       "answers_count": 0,
       "correct_rate": 0.0,
       "wrong_pct": 100,
-      "metrics_ts": "2026-12-05T21:17:42+00:00"
+      "metrics_ts": "2026-12-06T21:22:18+00:00"
     },
     {
       "survey_id": "6aff680770ad3707ce5378e6",
@@ -410,10 +410,10 @@
       "mixed": true,
       "photo_count": 15,
       "text_count": 15,
-      "answers_count": 1963,
+      "answers_count": 1969,
       "correct_rate": 0.6486,
       "wrong_pct": 35,
-      "metrics_ts": "2026-12-05T21:17:50+00:00"
+      "metrics_ts": "2026-12-06T21:22:26+00:00"
     },
     {
       "survey_id": "6b00b4e6ff8465204b17db8a",
@@ -429,7 +429,7 @@
       "answers_count": 0,
       "correct_rate": 0.0,
       "wrong_pct": 100,
-      "metrics_ts": "2026-12-05T21:17:51+00:00"
+      "metrics_ts": "2026-12-06T21:22:26+00:00"
     },
     {
       "survey_id": "6b01fa12bf4fde2c8d6ed362",
@@ -448,10 +448,10 @@
       "mixed": true,
       "photo_count": 2,
       "text_count": 13,
-      "answers_count": 6133,
-      "correct_rate": 0.7696,
+      "answers_count": 6172,
+      "correct_rate": 0.7695,
       "wrong_pct": 23,
-      "metrics_ts": "2026-12-05T21:18:15+00:00"
+      "metrics_ts": "2026-12-06T21:22:49+00:00"
     },
     {
       "survey_id": "6b04ded9a9feda5260a069c6",
@@ -481,10 +481,10 @@
       "mixed": true,
       "photo_count": 15,
       "text_count": 15,
-      "answers_count": 2652,
+      "answers_count": 2872,
       "correct_rate": 0.5591,
       "wrong_pct": 44,
-      "metrics_ts": "2026-12-05T21:18:27+00:00"
+      "metrics_ts": "2026-12-06T21:23:01+00:00"
     },
     {
       "survey_id": "6b075dc4b6fc0576db157f80",
@@ -500,7 +500,7 @@
       "answers_count": 0,
       "correct_rate": 0.0,
       "wrong_pct": 100,
-      "metrics_ts": "2026-12-05T21:18:27+00:00"
+      "metrics_ts": "2026-12-06T21:23:02+00:00"
     },
     {
       "survey_id": "6b08af9333edce00268f7109",
@@ -530,10 +530,10 @@
       "mixed": true,
       "photo_count": 15,
       "text_count": 15,
-      "answers_count": 1209,
-      "correct_rate": 0.6715,
+      "answers_count": 1221,
+      "correct_rate": 0.6712,
       "wrong_pct": 33,
-      "metrics_ts": "2026-12-05T21:18:32+00:00"
+      "metrics_ts": "2026-12-06T21:23:07+00:00"
     },
     {
       "survey_id": "6b0b3ef2a9feda0e67429e72",
@@ -552,10 +552,10 @@
       "mixed": true,
       "photo_count": 3,
       "text_count": 12,
-      "answers_count": 3512,
-      "correct_rate": 0.789,
+      "answers_count": 3823,
+      "correct_rate": 0.7899,
       "wrong_pct": 21,
-      "metrics_ts": "2026-12-05T21:18:43+00:00"
+      "metrics_ts": "2026-12-06T21:23:18+00:00"
     },
     {
       "survey_id": "6b0c95b670ad371697d44f7d",
@@ -571,7 +571,7 @@
       "answers_count": 0,
       "correct_rate": 0.0,
       "wrong_pct": 100,
-      "metrics_ts": "2026-12-05T21:18:44+00:00"
+      "metrics_ts": "2026-12-06T21:23:19+00:00"
     },
     {
       "survey_id": "6b0e42cc70ad370027d44fc1",
@@ -590,10 +590,10 @@
       "mixed": true,
       "photo_count": 1,
       "text_count": 14,
-      "answers_count": 4993,
-      "correct_rate": 0.7994,
+      "answers_count": 5606,
+      "correct_rate": 0.7995,
       "wrong_pct": 20,
-      "metrics_ts": "2026-12-05T21:18:59+00:00"
+      "metrics_ts": "2026-12-06T21:23:38+00:00"
     },
     {
       "survey_id": "6b1004eabf4fde0029b2b655",
@@ -612,10 +612,10 @@
       "mixed": true,
       "photo_count": 1,
       "text_count": 14,
-      "answers_count": 8086,
-      "correct_rate": 0.6648,
+      "answers_count": 8229,
+      "correct_rate": 0.6649,
       "wrong_pct": 34,
-      "metrics_ts": "2026-12-05T21:19:28+00:00"
+      "metrics_ts": "2026-12-06T21:24:06+00:00"
     },
     {
       "survey_id": "6b119115bf4fde124fb2b5f3",
@@ -634,10 +634,10 @@
       "mixed": true,
       "photo_count": 2,
       "text_count": 12,
-      "answers_count": 3742,
-      "correct_rate": 0.7299,
+      "answers_count": 4595,
+      "correct_rate": 0.7281,
       "wrong_pct": 27,
-      "metrics_ts": "2026-12-05T21:19:38+00:00"
+      "metrics_ts": "2026-12-06T21:24:20+00:00"
     },
     {
       "survey_id": "6b13320670ad372593519d0c",
