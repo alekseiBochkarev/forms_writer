@@ -16,7 +16,11 @@
     (`photo_themes` рубрики) с квотами на тему, текстовый — по нескольким
     областям знаний (`text_themes`); без этих списков выпуск собирается по одной
     теме. Вопросы чередуются, чтобы кадры работали визуальными крючками по всей
-    форме.
+    форме;
+  - `topic` — текстовая рубрика по теме (литература, СССР, цитаты, русский
+    язык): вопросы генерируются по `themes`/`text_themes` с механикой
+    `question_style`, проходят фактчек и дедупликацию и публикуются обычными
+    enum-вопросами без картинок.
 """
 
 from __future__ import annotations
@@ -944,6 +948,186 @@ def _trap_publish(
     return 0
 
 
+def _collect_topic_questions(
+    cfg, state: Dict[str, Any], rubric: Rubric
+) -> List[Dict[str, Any]]:
+    """Собрать вопросы текстовой рубрики (source=topic).
+
+    Переиспользует текстовый блок смешанных рубрик: квоты по темам, фактчек,
+    дедупликация против истории эрудиции и рубрик, добор со второго прохода.
+    """
+    topics = rubric.topic_candidates()
+    if not topics:
+        return []
+    return _collect_text_block(
+        cfg,
+        state,
+        topics,
+        rubric.questions_count,
+        style=rubric.question_style,
+    )
+
+
+def _topic_dry_run(
+    cfg, state: Dict[str, Any], rubric: Rubric, series_no: int
+) -> int:
+    """Сухая сборка текстовой рубрики без обращений к API (LLM не вызывается)."""
+    log.info(
+        "DRY-RUN рубрики «%s» (topic): Яндекс Формы не вызываются, LLM не "
+        "вызывается, вопросы синтетические.",
+        rubric.id,
+    )
+    need = rubric.questions_count
+    topics = rubric.topic_candidates()
+    log.info(
+        "Рубрика «%s» (%s): текстовые вопросы, тем: %s, вопросов: %s, "
+        "порог: %s/%s",
+        rubric.id,
+        rubric.series_name,
+        len(topics),
+        need,
+        rubric.threshold,
+        need,
+    )
+    for topic in topics:
+        log.info("  тема: %s", topic)
+    if (rubric.question_style or "").strip():
+        log.info("  механика: %s", rubric.question_style.strip())
+
+    correct_answers = [f"верный вариант {i + 1}" for i in range(need)]
+    title_history = getattr(cfg, "photo_title_history", 10) or 10
+    used_titles = list(state.get("used_titles") or [])[-title_history:]
+    title = build_rubric_title(
+        rubric,
+        series_no,
+        need,
+        used_titles=used_titles,
+        correct_answers=correct_answers,
+    )
+    log.info("  заголовок: %s", title)
+
+    for i in range(need):
+        topic = topics[i % len(topics)] if topics else rubric.series_name
+        answer = correct_answers[i]
+        log.info("  %2d. Вопрос по теме «%s» №%s", i + 1, topic, i + 1)
+        log.info("      правильный ответ: %s", answer)
+        for option in (answer, "вариант 2", "вариант 3", "вариант 4"):
+            log.info("        %s%s", option, " *" if option == answer else "")
+
+    if (rubric.comment_prompt or "").strip():
+        log.info("  + вопрос для комментариев: %s", rubric.comment_prompt.strip())
+
+    log.info(
+        "DRY-RUN: будет опубликовано вопросов %s (порог %s), состояние — %s",
+        need,
+        rubric.threshold,
+        cfg.rubrics_state_file,
+    )
+    return 0
+
+
+def _topic_publish(
+    cfg, state: Dict[str, Any], rubric: Rubric, series_no: int
+) -> int:
+    """Боевая сборка и публикация текстовой рубрики (без картинок)."""
+    if not cfg.yandex_token or not cfg.yandex_org_id:
+        log.error("Для публикации рубрики не заданы YANDEX_FORMS_TOKEN / YANDEX_ORG_ID")
+        return 1
+
+    topics = rubric.topic_candidates()
+    if not topics:
+        log.error(
+            "Рубрика «%s»: не заданы темы (themes/text_themes) — публикация "
+            "отменена.",
+            rubric.id,
+        )
+        return 1
+
+    need = rubric.questions_count
+    log.info(
+        "Рубрика «%s» (%s): текстовые вопросы, тем: %s, вопросов: %s, "
+        "порог: %s/%s",
+        rubric.id,
+        rubric.series_name,
+        len(topics),
+        need,
+        rubric.threshold,
+        need,
+    )
+    for topic in topics:
+        log.info("  тема: %s", topic)
+
+    questions = _collect_topic_questions(cfg, state, rubric)
+    minimum = _mixed_minimum(rubric)
+    if len(questions) < minimum:
+        log.error(
+            "Подготовлено %s вопросов — меньше минимума %s. Публикация отменена.",
+            len(questions),
+            minimum,
+        )
+        return 1
+
+    title_history = getattr(cfg, "photo_title_history", 10) or 10
+    used_titles = list(state.get("used_titles") or [])[-title_history:]
+    count = len(questions)
+
+    def title_builder(_used, _answers):
+        return build_rubric_title(
+            rubric,
+            series_no,
+            count,
+            used_titles=used_titles,
+            correct_answers=_answers,
+        )
+
+    result = _publish_plain_form(
+        cfg,
+        questions,
+        minimum=minimum,
+        title_builder=title_builder,
+        comment_prompt=rubric.comment_prompt,
+    )
+    if result is None:
+        return 1
+
+    base_title = result["base_title"]
+    added = result["added"]
+    survey_id = result["survey_id"]
+    public_url = result["public_url"]
+
+    entry = record_publish(
+        state,
+        survey_id=survey_id,
+        url=public_url,
+        rubric_id=rubric.id,
+        series_no=series_no,
+        threshold=rubric.threshold,
+        count=len(added),
+    )
+    entry["title"] = base_title
+    entry["theme"] = ", ".join(topics)
+
+    asked = state.setdefault("asked_questions", [])
+    asked.extend(q["question"] for q in added)
+    state["asked_questions"] = asked[-photo_flow.ASKED_HISTORY_LIMIT:]
+
+    used_titles_state = state.setdefault("used_titles", [])
+    used_titles_state.append(base_title)
+    state["used_titles"] = used_titles_state[-photo_flow.TITLE_HISTORY_LIMIT:]
+
+    save_state(cfg.rubrics_state_file, state)
+    log.info("Состояние сохранено: %s", cfg.rubrics_state_file)
+
+    try:
+        posted = publisher.publish_announcement(cfg, survey_id, len(added), base_title)
+    except Exception as exc:  # noqa: BLE001 - анонс не должен ронять выпуск
+        log.warning("Не удалось опубликовать анонс: %s", exc)
+    else:
+        if posted:
+            log.info("Анонс опубликован: %s", ", ".join(posted))
+    return 0
+
+
 def interleave_questions(
     photo_questions: List[Dict[str, Any]],
     text_questions: List[Dict[str, Any]],
@@ -1208,6 +1392,7 @@ def _collect_text_block(
     topics: List[str],
     need: int,
     photo_questions: Optional[List[Dict[str, Any]]] = None,
+    style: str = "",
 ) -> List[Dict[str, Any]]:
     """Текстовый блок по нескольким темам: квота на тему плюс проход добора.
 
@@ -1241,8 +1426,16 @@ def _collect_text_block(
             if want <= 0:
                 continue
             try:
+                kwargs = {
+                    "avoid": avoid,
+                    "extra": _mixed_extra_text(want),
+                }
+                # Пустой style не передаём: смешанные рубрики и их тестовые
+                # заглушки работают со старой сигнатурой без этого аргумента.
+                if (style or "").strip():
+                    kwargs["style"] = style
                 candidates = generate_topic_questions(
-                    _llm_cfg(cfg), topic, want, avoid=avoid, extra=_mixed_extra_text(want)
+                    _llm_cfg(cfg), topic, want, **kwargs
                 )
             except Exception as exc:  # noqa: BLE001 - один сбой не роняет выпуск
                 log.error(
@@ -1636,6 +1829,7 @@ def run_rubric(
     Проверяет разрешение публикации (не чаще раза в UTC-день на рубрику,
     `force` обходит) и диспетчеризует по `source`: `photo` — фото-конвейер,
     `trap` — конвейер вопросов-ловушек (LLM + фактчек, без картинок),
+    `topic` — текстовые вопросы по теме с механикой `question_style`,
     `mixed` — кадры из фото-конвейера плюс текстовые вопросы (по одной теме
     или по нескольким — см. `photo_themes`/`text_themes` рубрики).
     """
@@ -1670,6 +1864,11 @@ def run_rubric(
         if dry_run:
             return _trap_dry_run(cfg, state, rubric, series_no)
         return _trap_publish(cfg, state, rubric, series_no)
+
+    if rubric.source == "topic":
+        if dry_run:
+            return _topic_dry_run(cfg, state, rubric, series_no)
+        return _topic_publish(cfg, state, rubric, series_no)
 
     if not dry_run and not cfg.photo_flow_enabled:
         # Фото-рубрике и смешанному выпуску нужны источники изображений;

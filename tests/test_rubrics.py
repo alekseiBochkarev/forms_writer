@@ -24,10 +24,10 @@ from state import (
 
 
 def test_load_rubrics_defaults_when_env_empty():
-    """Без RUBRICS берутся четыре встроенные рубрики a/b/d/e."""
+    """Без RUBRICS берутся встроенные рубрики a/b/d/e и текстовые f–l."""
     rubrics = load_rubrics()
 
-    assert set(rubrics.rubrics) == {"a", "b", "d", "e"}
+    assert set(rubrics.rubrics) == {"a", "b", "d", "e", "f", "g", "h", "i", "j", "k", "l"}
     a = rubrics.get("a")
     assert a is not None
     assert a.series_name == "Знаток по кино"
@@ -263,6 +263,53 @@ def test_load_rubrics_photo_themes_rejected_for_non_mixed_source():
     assert "source=mixed" in str(exc.value)
 
 
+def test_load_rubrics_topic_parses_style_and_candidates():
+    """source=topic: темы свободные (не из PHOTO_THEMES), стиль сохраняется."""
+    payload = [
+        {
+            "id": "t",
+            "series_name": "Литература",
+            "source": "topic",
+            "questions_count": 10,
+            "threshold": 7,
+            "text_themes": ["русская классика"],
+            "question_style": "по названию книги назовите автора",
+            "title_templates": ["Кто написал эти {count} книг?"],
+        }
+    ]
+    os.environ["RUBRICS"] = json.dumps(payload, ensure_ascii=False)
+    try:
+        rubric = load_rubrics().get("t")
+    finally:
+        del os.environ["RUBRICS"]
+
+    assert rubric.source == "topic"
+    assert rubric.question_style == "по названию книги назовите автора"
+    assert rubric.topic_candidates() == ["русская классика"]
+
+
+def test_load_rubrics_topic_requires_topics():
+    """source=topic без themes/text_themes — ошибка конфигурации."""
+    payload = [
+        {
+            "id": "t",
+            "series_name": "Литература",
+            "source": "topic",
+            "questions_count": 10,
+            "threshold": 7,
+            "title_templates": ["Тест {threshold} из {count}"],
+        }
+    ]
+    os.environ["RUBRICS"] = json.dumps(payload, ensure_ascii=False)
+    try:
+        with pytest.raises(ValueError) as exc:
+            load_rubrics()
+    finally:
+        del os.environ["RUBRICS"]
+
+    assert "source=topic" in str(exc.value)
+
+
 def test_load_rubrics_env_override_and_disabled():
     """RUBRICS из окружения полностью переопределяет встроенный список."""
     payload = [
@@ -294,7 +341,9 @@ def test_load_config_attaches_rubrics():
     cfg = config.load_config({"dry_run": True}, require_questions=False)
 
     assert cfg.rubrics is not None
-    assert {r.id for r in cfg.rubrics.enabled_rubrics()} == {"a", "b", "d", "e"}
+    assert {r.id for r in cfg.rubrics.enabled_rubrics()} == {
+        "a", "b", "d", "e", "f", "g", "h", "i", "j", "k", "l"
+    }
 
 
 # --- Состояние рубрик (state.py) ----------------------------------------------

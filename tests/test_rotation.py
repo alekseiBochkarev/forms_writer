@@ -22,7 +22,7 @@ def test_mandatory_flows_are_always_scheduled():
 def test_pool_and_mandatory_flows_are_separate():
     """Пул дополнительных потоков не пересекается с обязательными."""
     assert not set(rotation.MANDATORY_FLOWS) & set(rotation.EXTRA_FLOWS)
-    assert len(rotation.EXTRA_FLOWS) == 4
+    assert len(rotation.EXTRA_FLOWS) == 11
     assert rotation.EXTRA_PER_DAY == 1
 
 
@@ -40,8 +40,8 @@ def test_three_flows_per_day_and_extras_unique():
         assert set(flows[2:]) <= set(rotation.EXTRA_FLOWS)
 
 
-def test_each_extra_flow_runs_once_per_four_days():
-    """Цикл ротации: за четыре дня каждый поток пула выходит ровно раз."""
+def test_each_extra_flow_runs_once_per_cycle():
+    """Цикл ротации: за полный круг каждый поток пула выходит ровно раз."""
     start = date(2026, 1, 5)
     counters = {flow: 0 for flow in rotation.EXTRA_FLOWS}
     for offset in range(len(rotation.EXTRA_FLOWS)):
