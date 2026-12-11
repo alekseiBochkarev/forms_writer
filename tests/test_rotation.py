@@ -1,4 +1,4 @@
-"""Ротация выпусков: эрудиция и кино каждый день плюс один поток из пула."""
+"""Ротация выпусков: эрудиция и кино каждый день плюс потоки из пула."""
 
 from __future__ import annotations
 
@@ -23,32 +23,32 @@ def test_pool_and_mandatory_flows_are_separate():
     """Пул дополнительных потоков не пересекается с обязательными."""
     assert not set(rotation.MANDATORY_FLOWS) & set(rotation.EXTRA_FLOWS)
     assert len(rotation.EXTRA_FLOWS) == 11
-    assert rotation.EXTRA_PER_DAY == 1
+    assert rotation.EXTRA_PER_DAY == 2
 
 
-def test_three_flows_per_day_and_extras_unique():
-    """В день ровно три теста, и все они разные."""
+def test_four_flows_per_day_and_extras_unique():
+    """В день ровно четыре теста (эрудиция, кино и два потока пула), все разные."""
     start = date(2026, 1, 1)
     for offset in range(365):
         day = start + timedelta(days=offset)
         flows = rotation.planned_flows(day)
         assert len(flows) == len(rotation.MANDATORY_FLOWS) + rotation.EXTRA_PER_DAY
-        assert len(flows) == 3
+        assert len(flows) == 4
         assert len(set(flows)) == len(flows)
         assert flows[0] == "erudition"
         assert flows[1] == "rubric:d"
         assert set(flows[2:]) <= set(rotation.EXTRA_FLOWS)
 
 
-def test_each_extra_flow_runs_once_per_cycle():
-    """Цикл ротации: за полный круг каждый поток пула выходит ровно раз."""
+def test_each_extra_flow_runs_evenly():
+    """Ротация равномерна: на длине пула каждый поток выходит одинаково часто."""
     start = date(2026, 1, 5)
     counters = {flow: 0 for flow in rotation.EXTRA_FLOWS}
     for offset in range(len(rotation.EXTRA_FLOWS)):
         for flow in rotation.planned_extras(start + timedelta(days=offset)):
             counters[flow] += 1
 
-    assert counters == {flow: 1 for flow in rotation.EXTRA_FLOWS}
+    assert counters == {flow: rotation.EXTRA_PER_DAY for flow in rotation.EXTRA_FLOWS}
     assert sum(counters.values()) == len(rotation.EXTRA_FLOWS) * rotation.EXTRA_PER_DAY
 
 
