@@ -1,5 +1,5 @@
 {
-  "last_publish_date": "2026-11-24",
+  "last_publish_date": "2026-12-16",
   "published": [
     {
       "date": "2026-09-24",
@@ -3547,6 +3547,95 @@
           "license": "CC BY-SA 4.0"
         }
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "survey_id": "6b2241d333edce0f54dc3a63",
+      "url": "https://forms.yandex.ru/u/6b2241d333edce0f54dc3a63/",
+      "theme": "портреты русских писателей",
+      "title": "Только 1 из 10 угадает всё на этих фото. Проверьте себя 1",
+      "images": [
+        {
+          "source": "openverse",
+          "url": "https://live.staticflickr.com/3022/2476199637_7614171b19_b.jpg",
+          "page_url": "https://www.flickr.com/photos/69455149@N00/2476199637",
+          "title": "Фёдор Михайлович Достоевский",
+          "author": "pterjan",
+          "license": "by-sa 2.0"
+        },
+        {
+          "source": "openverse",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Anton_Chekhov_statue%2C_Tomsk%2C_Russia.jpg",
+          "page_url": "https://commons.wikimedia.org/w/index.php?curid=69630216",
+          "title": "Anton Chekhov statue, Tomsk, Russia",
+          "author": "Sandy Balfour",
+          "license": "by-sa 4.0"
+        },
+        {
+          "source": "wikimedia",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Pushkin_statue.jpg/1280px-Pushkin_statue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Pushkin_statue.jpg",
+          "title": "Pushkin statue.jpg",
+          "author": "Armenak Margarian",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "source": "wikimedia",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Mikhail_lermontov.jpg/1280px-Mikhail_lermontov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Mikhail_lermontov.jpg",
+          "title": "Mikhail lermontov.jpg",
+          "author": "Petr Zabolotskiy",
+          "license": "Public domain"
+        },
+        {
+          "source": "wikimedia",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/N.Gogol_by_F.Moller_%281840%2C_Tretyakov_gallery%29.jpg/1280px-N.Gogol_by_F.Moller_%281840%2C_Tretyakov_gallery%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page_url": "https://commons.wikimedia.org/wiki/File:N.Gogol_by_F.Moller_(1840,_Tretyakov_gallery).jpg",
+          "title": "N.Gogol by F.Moller (1840, Tretyakov gallery).jpg",
+          "author": "Otto Friedrich Theodor von Möller",
+          "license": "Public domain"
+        },
+        {
+          "source": "wikimedia",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Turgenev_by_Repin.jpg/1280px-Turgenev_by_Repin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Turgenev_by_Repin.jpg",
+          "title": "Turgenev by Repin.jpg",
+          "author": "Ilya Repin",
+          "license": "Public domain"
+        },
+        {
+          "source": "wikimedia",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Vladimir_Mayakovsky_1927.jpg/1280px-Vladimir_Mayakovsky_1927.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Vladimir_Mayakovsky_1927.jpg",
+          "title": "Vladimir Mayakovsky 1927.jpg",
+          "author": "Viktor Bulla",
+          "license": "Public domain"
+        },
+        {
+          "source": "wikimedia",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Sergey_Yesenin_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Sergey_Yesenin_2.jpg",
+          "title": "Sergey Yesenin 2.jpg",
+          "author": "Unknown authorUnknown author",
+          "license": "Public domain"
+        },
+        {
+          "source": "wikimedia",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Kuzma_Petrov-Vodkin._Portrait_of_Anna_Akhmatova._1922.jpg/1280px-Kuzma_Petrov-Vodkin._Portrait_of_Anna_Akhmatova._1922.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Kuzma_Petrov-Vodkin._Portrait_of_Anna_Akhmatova._1922.jpg",
+          "title": "Kuzma Petrov-Vodkin. Portrait of Anna Akhmatova. 1922.jpg",
+          "author": "Kuzma Petrov-Vodkin",
+          "license": "Public domain"
+        },
+        {
+          "source": "wikimedia",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Ivan_Bunin_%28sepia%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Ivan_Bunin_(sepia).jpg",
+          "title": "Ivan Bunin (sepia).jpg",
+          "author": "Georgi Vasilievich Trunov",
+          "license": "Public domain"
+        }
+      ]
     }
   ],
   "asked_questions": [
@@ -3949,13 +4038,24 @@
     "хищные птицы: Сыч воробьиный",
     "хищные птицы: Неясыть длиннохвостая",
     "хищные птицы: Неясыть серая",
-    "хищные птицы: Сова болотная"
+    "хищные птицы: Сова болотная",
+    "портреты русских писателей: Фёдор Михайлович Достоевский",
+    "портреты русских писателей: Антон Павлович Чехов",
+    "портреты русских писателей: Александр Сергеевич Пушкин",
+    "портреты русских писателей: Михаил Юрьевич Лермонтов",
+    "портреты русских писателей: Николай Васильевич Гоголь",
+    "портреты русских писателей: Иван Сергеевич Тургенев",
+    "портреты русских писателей: Владимир Владимирович Маяковский",
+    "портреты русских писателей: Сергей Александрович Есенин",
+    "портреты русских писателей: Анна Андреевна Ахматова",
+    "портреты русских писателей: Иван Алексеевич Бунин"
   ],
   "used_themes": [
     "породы собак",
     "картины из школьной программы",
     "достопримечательности и места",
-    "хищные птицы"
+    "хищные птицы",
+    "портреты русских писателей"
   ],
   "used_entities": {
     "советские фильмы": [
@@ -4379,6 +4479,18 @@
       "Медоед",
       "Газель Томсона",
       "Розовый фламинго"
+    ],
+    "портреты русских писателей": [
+      "Фёдор Михайлович Достоевский",
+      "Антон Павлович Чехов",
+      "Александр Сергеевич Пушкин",
+      "Михаил Юрьевич Лермонтов",
+      "Николай Васильевич Гоголь",
+      "Иван Сергеевич Тургенев",
+      "Владимир Владимирович Маяковский",
+      "Сергей Александрович Есенин",
+      "Анна Андреевна Ахматова",
+      "Иван Алексеевич Бунин"
     ]
   },
   "used_titles": [
@@ -4408,6 +4520,7 @@
     "Вы настоящий собаковод, если назовёте все 10 пород собак",
     "Узнаете ли вы эти 10 шедевров живописи по фрагменту?",
     "Вы путешественник, если узнаете эти 10 достопримечательностей без подсказок",
-    "Только 1 из 10 узнаёт этих птиц по фото. Проверьте себя"
+    "Только 1 из 10 узнаёт этих птиц по фото. Проверьте себя",
+    "Только 1 из 10 угадает всё на этих фото. Проверьте себя"
   ]
 }
