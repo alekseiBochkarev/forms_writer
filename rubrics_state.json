@@ -11,10 +11,10 @@
       "count": 9,
       "publish_ts": "2026-10-22T17:55:09+00:00",
       "title": "Тест. меньше половины% прошедших ошибаются в этих вопросах. Сможете взять 8 из 9? №1",
-      "answers_count": 7274,
-      "correct_rate": 0.7542,
+      "answers_count": 9504,
+      "correct_rate": 0.7477,
       "wrong_pct": 25,
-      "metrics_ts": "2026-12-14T04:19:50+00:00"
+      "metrics_ts": "2026-12-22T19:56:41+00:00"
     },
     {
       "survey_id": "6adb9f68bf4fde243f07e958",
@@ -27,10 +27,10 @@
       "publish_ts": "2026-10-23T17:55:19+00:00",
       "title": "Вы настоящий знаток картин, если угадаете 8/10 шедевров по фрагменту. Выпуск №1",
       "theme": "картины из школьной программы",
-      "answers_count": 781,
-      "correct_rate": 0.7476,
+      "answers_count": 969,
+      "correct_rate": 0.7509,
       "wrong_pct": 25,
-      "metrics_ts": "2026-12-14T04:19:53+00:00"
+      "metrics_ts": "2026-12-22T19:56:43+00:00"
     },
     {
       "survey_id": "6adcdd1270ad374142647d9c",
@@ -45,7 +45,7 @@
       "answers_count": 4,
       "correct_rate": 0.5833,
       "wrong_pct": 42,
-      "metrics_ts": "2026-12-14T04:19:54+00:00"
+      "metrics_ts": "2026-12-22T19:56:43+00:00"
     },
     {
       "survey_id": "6ade35e9bf4fde628007e984",
@@ -60,7 +60,7 @@
       "answers_count": 1,
       "correct_rate": 0.8571,
       "wrong_pct": 14,
-      "metrics_ts": "2026-12-14T04:19:54+00:00"
+      "metrics_ts": "2026-12-22T19:56:44+00:00"
     },
     {
       "survey_id": "6adfa604bf4fde0b61fc249d",
@@ -76,7 +76,7 @@
       "answers_count": 0,
       "correct_rate": 0.0,
       "wrong_pct": 100,
-      "metrics_ts": "2026-12-14T04:19:55+00:00"
+      "metrics_ts": "2026-12-22T19:56:44+00:00"
     },
     {
       "survey_id": "6ae0ef85bf4fde2b44fc2491",
@@ -91,7 +91,7 @@
       "answers_count": 2,
       "correct_rate": 0.65,
       "wrong_pct": 35,
-      "metrics_ts": "2026-12-14T04:19:56+00:00"
+      "metrics_ts": "2026-12-22T19:56:45+00:00"
     },
     {
       "survey_id": "6ae395dcbf4fde6f67fc2518",
@@ -106,7 +106,7 @@
       "answers_count": 0,
       "correct_rate": 0.0,
       "wrong_pct": 100,
-      "metrics_ts": "2026-12-14T04:19:56+00:00"
+      "metrics_ts": "2026-12-22T19:56:45+00:00"
     },
     {
       "survey_id": "6ae62820bf4fde238559e0f4",
@@ -122,7 +122,7 @@
       "answers_count": 0,
       "correct_rate": 0.0,
       "wrong_pct": 100,
-      "metrics_ts": "2026-12-14T04:19:57+00:00"
+      "metrics_ts": "2026-12-22T19:56:46+00:00"
     },
     {
       "survey_id": "6ae7839abf4fde435559e0fc",
@@ -137,7 +137,7 @@
       "answers_count": 0,
       "correct_rate": 0.0,
       "wrong_pct": 100,
-      "metrics_ts": "2026-12-14T04:19:57+00:00"
+      "metrics_ts": "2026-12-22T19:56:46+00:00"
     },
     {
       "survey_id": "6ae90b3770ad37187043841e",
@@ -152,7 +152,7 @@
       "answers_count": 2,
       "correct_rate": 0.8333,
       "wrong_pct": 17,
-      "metrics_ts": "2026-12-14T04:19:58+00:00"
+      "metrics_ts": "2026-12-22T19:56:46+00:00"
     },
     {
       "survey_id": "6aea3e2bbf4fde2e00d157ed",
@@ -168,10 +168,10 @@
       "mixed": true,
       "photo_count": 1,
       "text_count": 14,
-      "answers_count": 16942,
-      "correct_rate": 0.7187,
+      "answers_count": 17598,
+      "correct_rate": 0.7192,
       "wrong_pct": 28,
-      "metrics_ts": "2026-12-14T04:20:51+00:00"
+      "metrics_ts": "2026-12-22T19:57:28+00:00"
     },
     {
       "survey_id": "6aeb93f933edce0028ba5db3",
@@ -186,7 +186,7 @@
       "answers_count": 1,
       "correct_rate": 0.5714,
       "wrong_pct": 43,
-      "metrics_ts": "2026-12-14T04:20:52+00:00"
+      "metrics_ts": "2026-12-22T19:57:28+00:00"
     },
     {
       "survey_id": "6aece7a0bf4fde081d866979",
@@ -201,7 +201,7 @@
       "answers_count": 2,
       "correct_rate": 0.5,
       "wrong_pct": 50,
-      "metrics_ts": "2026-12-14T04:20:53+00:00"
+      "metrics_ts": "2026-12-22T19:57:29+00:00"
     },
     {
       "survey_id": "6aee307db6fc051e8e65fd1e",
@@ -216,7 +216,7 @@
       "answers_count": 1,
       "correct_rate": 0.6,
       "wrong_pct": 40,
-      "metrics_ts": "2026-12-14T04:20:53+00:00"
+      "metrics_ts": "2026-12-22T19:57:29+00:00"
     },
     {
       "survey_id": "6aef66e4ff84652a25900baa",
@@ -231,7 +231,7 @@
       "answers_count": 0,
       "correct_rate": 0.0,
       "wrong_pct": 100,
-      "metrics_ts": "2026-12-14T04:20:54+00:00"
+      "metrics_ts": "2026-12-22T19:57:30+00:00"
     },
     {
       "survey_id": "6af0bc63ff84653b76900baf",
@@ -246,7 +246,7 @@
       "answers_count": 1,
       "correct_rate": 0.75,
       "wrong_pct": 25,
-      "metrics_ts": "2026-12-14T04:20:55+00:00"
+      "metrics_ts": "2026-12-22T19:57:30+00:00"
     },
     {
       "survey_id": "6af24fa470ad374fbcbd509c",
@@ -261,7 +261,7 @@
       "answers_count": 0,
       "correct_rate": 0.0,
       "wrong_pct": 100,
-      "metrics_ts": "2026-12-14T04:20:56+00:00"
+      "metrics_ts": "2026-12-22T19:57:31+00:00"
     },
     {
       "survey_id": "6af37cc6bf4fde5c1a33df61",
@@ -276,7 +276,7 @@
       "answers_count": 0,
       "correct_rate": 0.0,
       "wrong_pct": 100,
-      "metrics_ts": "2026-12-14T04:20:56+00:00"
+      "metrics_ts": "2026-12-22T19:57:31+00:00"
     },
     {
       "survey_id": "6af4ca44ff846576908fe836",
@@ -291,7 +291,7 @@
       "answers_count": 0,
       "correct_rate": 0.0,
       "wrong_pct": 100,
-      "metrics_ts": "2026-12-14T04:20:57+00:00"
+      "metrics_ts": "2026-12-22T19:57:31+00:00"
     },
     {
       "survey_id": "6af772a6bf4fde16cbfae49a",
@@ -307,7 +307,7 @@
       "answers_count": 0,
       "correct_rate": 0.0,
       "wrong_pct": 100,
-      "metrics_ts": "2026-12-14T04:20:57+00:00"
+      "metrics_ts": "2026-12-22T19:57:32+00:00"
     },
     {
       "survey_id": "6af8ad5970ad372e544f2572",
@@ -323,10 +323,10 @@
       "mixed": true,
       "photo_count": 14,
       "text_count": 16,
-      "answers_count": 2774,
-      "correct_rate": 0.7669,
+      "answers_count": 2942,
+      "correct_rate": 0.7677,
       "wrong_pct": 23,
-      "metrics_ts": "2026-12-14T04:21:10+00:00"
+      "metrics_ts": "2026-12-22T19:57:41+00:00"
     },
     {
       "survey_id": "6afa05b2a9feda46155f828f",
@@ -342,7 +342,7 @@
       "answers_count": 0,
       "correct_rate": 0.0,
       "wrong_pct": 100,
-      "metrics_ts": "2026-12-14T04:21:10+00:00"
+      "metrics_ts": "2026-12-22T19:57:42+00:00"
     },
     {
       "survey_id": "6afb88daff8465060cc3d605",
@@ -361,10 +361,10 @@
       "mixed": true,
       "photo_count": 1,
       "text_count": 14,
-      "answers_count": 5013,
-      "correct_rate": 0.8433,
+      "answers_count": 5586,
+      "correct_rate": 0.8444,
       "wrong_pct": 16,
-      "metrics_ts": "2026-12-14T04:21:29+00:00"
+      "metrics_ts": "2026-12-22T19:57:57+00:00"
     },
     {
       "survey_id": "6afe14f2bf4fde00275ceda1",
@@ -380,7 +380,7 @@
       "answers_count": 0,
       "correct_rate": 0.0,
       "wrong_pct": 100,
-      "metrics_ts": "2026-12-14T04:21:30+00:00"
+      "metrics_ts": "2026-12-22T19:57:58+00:00"
     },
     {
       "survey_id": "6aff680770ad3707ce5378e6",
@@ -410,10 +410,10 @@
       "mixed": true,
       "photo_count": 15,
       "text_count": 15,
-      "answers_count": 2056,
-      "correct_rate": 0.6493,
+      "answers_count": 2202,
+      "correct_rate": 0.6499,
       "wrong_pct": 35,
-      "metrics_ts": "2026-12-14T04:21:39+00:00"
+      "metrics_ts": "2026-12-22T19:58:04+00:00"
     },
     {
       "survey_id": "6b00b4e6ff8465204b17db8a",
@@ -429,7 +429,7 @@
       "answers_count": 0,
       "correct_rate": 0.0,
       "wrong_pct": 100,
-      "metrics_ts": "2026-12-14T04:21:39+00:00"
+      "metrics_ts": "2026-12-22T19:58:04+00:00"
     },
     {
       "survey_id": "6b01fa12bf4fde2c8d6ed362",
@@ -448,10 +448,10 @@
       "mixed": true,
       "photo_count": 2,
       "text_count": 13,
-      "answers_count": 6451,
-      "correct_rate": 0.7697,
+      "answers_count": 6689,
+      "correct_rate": 0.7702,
       "wrong_pct": 23,
-      "metrics_ts": "2026-12-14T04:22:03+00:00"
+      "metrics_ts": "2026-12-22T19:58:28+00:00"
     },
     {
       "survey_id": "6b04ded9a9feda5260a069c6",
@@ -481,10 +481,10 @@
       "mixed": true,
       "photo_count": 15,
       "text_count": 15,
-      "answers_count": 3779,
-      "correct_rate": 0.5616,
+      "answers_count": 5626,
+      "correct_rate": 0.5635,
       "wrong_pct": 44,
-      "metrics_ts": "2026-12-14T04:22:18+00:00"
+      "metrics_ts": "2026-12-22T19:58:51+00:00"
     },
     {
       "survey_id": "6b075dc4b6fc0576db157f80",
@@ -497,10 +497,10 @@
       "publish_ts": "2026-11-25T22:14:56+00:00",
       "title": "Вы настоящий знаток картин, если угадаете 8/10 шедевров по фрагменту. Выпуск №8",
       "theme": "картины из школьной программы",
-      "answers_count": 1025,
-      "correct_rate": 0.7259,
-      "wrong_pct": 27,
-      "metrics_ts": "2026-12-14T04:22:20+00:00"
+      "answers_count": 1902,
+      "correct_rate": 0.7415,
+      "wrong_pct": 26,
+      "metrics_ts": "2026-12-22T19:58:56+00:00"
     },
     {
       "survey_id": "6b08af9333edce00268f7109",
@@ -530,10 +530,10 @@
       "mixed": true,
       "photo_count": 15,
       "text_count": 15,
-      "answers_count": 1375,
-      "correct_rate": 0.671,
+      "answers_count": 1745,
+      "correct_rate": 0.6713,
       "wrong_pct": 33,
-      "metrics_ts": "2026-12-14T04:22:24+00:00"
+      "metrics_ts": "2026-12-22T19:59:02+00:00"
     },
     {
       "survey_id": "6b0b3ef2a9feda0e67429e72",
@@ -552,10 +552,10 @@
       "mixed": true,
       "photo_count": 3,
       "text_count": 12,
-      "answers_count": 7481,
-      "correct_rate": 0.786,
-      "wrong_pct": 21,
-      "metrics_ts": "2026-12-14T04:22:51+00:00"
+      "answers_count": 9932,
+      "correct_rate": 0.7819,
+      "wrong_pct": 22,
+      "metrics_ts": "2026-12-22T19:59:38+00:00"
     },
     {
       "survey_id": "6b0c95b670ad371697d44f7d",
@@ -568,10 +568,10 @@
       "publish_ts": "2026-11-29T21:14:58+00:00",
       "title": "Вы настоящий кинолог, если угадаете 8/10 пород по фото. Проверьте себя №9",
       "theme": "породы собак",
-      "answers_count": 280,
-      "correct_rate": 0.5179,
+      "answers_count": 346,
+      "correct_rate": 0.5156,
       "wrong_pct": 48,
-      "metrics_ts": "2026-12-14T04:22:53+00:00"
+      "metrics_ts": "2026-12-22T19:59:39+00:00"
     },
     {
       "survey_id": "6b0e42cc70ad370027d44fc1",
@@ -590,10 +590,10 @@
       "mixed": true,
       "photo_count": 1,
       "text_count": 14,
-      "answers_count": 7278,
-      "correct_rate": 0.7973,
+      "answers_count": 9203,
+      "correct_rate": 0.796,
       "wrong_pct": 20,
-      "metrics_ts": "2026-12-14T04:23:19+00:00"
+      "metrics_ts": "2026-12-22T20:00:11+00:00"
     },
     {
       "survey_id": "6b1004eabf4fde0029b2b655",
@@ -612,10 +612,10 @@
       "mixed": true,
       "photo_count": 1,
       "text_count": 14,
-      "answers_count": 8893,
-      "correct_rate": 0.6657,
+      "answers_count": 10177,
+      "correct_rate": 0.6656,
       "wrong_pct": 33,
-      "metrics_ts": "2026-12-14T04:23:51+00:00"
+      "metrics_ts": "2026-12-22T20:00:46+00:00"
     },
     {
       "survey_id": "6b119115bf4fde124fb2b5f3",
@@ -634,10 +634,10 @@
       "mixed": true,
       "photo_count": 2,
       "text_count": 12,
-      "answers_count": 7049,
+      "answers_count": 9896,
       "correct_rate": 0.7275,
       "wrong_pct": 27,
-      "metrics_ts": "2026-12-14T04:24:16+00:00"
+      "metrics_ts": "2026-12-22T20:01:18+00:00"
     },
     {
       "survey_id": "6b13320670ad372593519d0c",
@@ -670,7 +670,7 @@
       "answers_count": 0,
       "correct_rate": 0.0,
       "wrong_pct": 100,
-      "metrics_ts": "2026-12-14T04:24:17+00:00"
+      "metrics_ts": "2026-12-22T20:01:19+00:00"
     },
     {
       "survey_id": "6b147ed770ad373058519d09",
@@ -689,10 +689,10 @@
       "mixed": true,
       "photo_count": 1,
       "text_count": 14,
-      "answers_count": 7095,
-      "correct_rate": 0.8024,
+      "answers_count": 10775,
+      "correct_rate": 0.7994,
       "wrong_pct": 20,
-      "metrics_ts": "2026-12-14T04:24:40+00:00"
+      "metrics_ts": "2026-12-22T20:01:58+00:00"
     },
     {
       "survey_id": "6b15d17470ad373e3c519d27",
@@ -711,10 +711,10 @@
       "mixed": true,
       "photo_count": 1,
       "text_count": 11,
-      "answers_count": 4019,
-      "correct_rate": 0.7649,
+      "answers_count": 7026,
+      "correct_rate": 0.7637,
       "wrong_pct": 24,
-      "metrics_ts": "2026-12-14T04:24:51+00:00"
+      "metrics_ts": "2026-12-22T20:02:18+00:00"
     },
     {
       "survey_id": "6b17731bbf4fde439cb2b65f",
@@ -733,10 +733,10 @@
       "mixed": true,
       "photo_count": 1,
       "text_count": 11,
-      "answers_count": 6500,
-      "correct_rate": 0.791,
+      "answers_count": 7974,
+      "correct_rate": 0.7903,
       "wrong_pct": 21,
-      "metrics_ts": "2026-12-14T04:25:12+00:00"
+      "metrics_ts": "2026-12-22T20:02:40+00:00"
     },
     {
       "survey_id": "6b189e29a9feda08e73c4bab",
@@ -769,7 +769,7 @@
       "answers_count": 0,
       "correct_rate": 0.0,
       "wrong_pct": 100,
-      "metrics_ts": "2026-12-14T04:25:13+00:00"
+      "metrics_ts": "2026-12-22T20:02:41+00:00"
     },
     {
       "survey_id": "6b1b982e33edce2fa1b9a3de",
@@ -782,10 +782,10 @@
       "publish_ts": "2026-12-11T06:29:08+00:00",
       "title": "9 книг — назовите автора. Тест №1",
       "theme": "русская и зарубежная классика",
-      "answers_count": 847,
-      "correct_rate": 0.8884,
+      "answers_count": 939,
+      "correct_rate": 0.8887,
       "wrong_pct": 11,
-      "metrics_ts": "2026-12-14T04:25:14+00:00"
+      "metrics_ts": "2026-12-22T20:02:43+00:00"
     },
     {
       "survey_id": "6b1ce931ff8465402461da41",
@@ -797,7 +797,11 @@
       "count": 15,
       "publish_ts": "2026-12-12T06:27:04+00:00",
       "title": "Сможете по одной строчке из песни вспомнить 15 советских фильмов?",
-      "theme": "советские фильмы и песни"
+      "theme": "советские фильмы и песни",
+      "answers_count": 5582,
+      "correct_rate": 0.9634,
+      "wrong_pct": 4,
+      "metrics_ts": "2026-12-22T20:03:00+00:00"
     },
     {
       "survey_id": "6b1e2836a9feda466f3c4b84",
@@ -809,7 +813,11 @@
       "count": 15,
       "publish_ts": "2026-12-13T05:08:14+00:00",
       "title": "Сможете вспомнить, из какого фильма каждая из 15 фраз? №1",
-      "theme": "советские фильмы"
+      "theme": "советские фильмы",
+      "answers_count": 7460,
+      "correct_rate": 0.9124,
+      "wrong_pct": 9,
+      "metrics_ts": "2026-12-22T20:03:23+00:00"
     },
     {
       "survey_id": "6b1f6d5abf4fde52d6c83199",
@@ -821,7 +829,11 @@
       "count": 15,
       "publish_ts": "2026-12-14T04:16:13+00:00",
       "title": "Сложный тест: назовите 15 писателей по фотографии. Выпуск №1",
-      "theme": "портреты русских писателей"
+      "theme": "портреты русских писателей",
+      "answers_count": 2132,
+      "correct_rate": 0.9614,
+      "wrong_pct": 4,
+      "metrics_ts": "2026-12-22T20:03:29+00:00"
     },
     {
       "survey_id": "6b222f1dff84650b5295090b",
@@ -833,7 +845,11 @@
       "count": 9,
       "publish_ts": "2026-12-16T06:26:44+00:00",
       "title": "Лёгкий тест по литературе: кто автор этих произведений? №2",
-      "theme": "русская и зарубежная классика"
+      "theme": "русская и зарубежная классика",
+      "answers_count": 0,
+      "correct_rate": 0.0,
+      "wrong_pct": 100,
+      "metrics_ts": "2026-12-22T20:03:29+00:00"
     },
     {
       "survey_id": "6b2426a6ff846515887011ad",
@@ -845,7 +861,11 @@
       "count": 15,
       "publish_ts": "2026-12-17T18:15:10+00:00",
       "title": "Песни из советских фильмов: узнайте фильм по строчке. Тест №2",
-      "theme": "советские фильмы и песни"
+      "theme": "советские фильмы и песни",
+      "answers_count": 10204,
+      "correct_rate": 0.8098,
+      "wrong_pct": 19,
+      "metrics_ts": "2026-12-22T20:04:04+00:00"
     },
     {
       "survey_id": "6b2574a833edce0029e17bfa",
@@ -857,7 +877,11 @@
       "count": 14,
       "publish_ts": "2026-12-18T18:00:17+00:00",
       "title": "Продолжите крылатую фразу из любимого фильма: 14 вопросов",
-      "theme": "советские фильмы"
+      "theme": "советские фильмы",
+      "answers_count": 0,
+      "correct_rate": 0.0,
+      "wrong_pct": 100,
+      "metrics_ts": "2026-12-22T20:04:04+00:00"
     },
     {
       "survey_id": "6b26bfe9b6fc050fb9380213",
@@ -869,7 +893,11 @@
       "count": 15,
       "publish_ts": "2026-12-19T17:33:38+00:00",
       "title": "Знаете ли вы синонимы этих 15 слов? №1",
-      "theme": "русский язык"
+      "theme": "русский язык",
+      "answers_count": 1933,
+      "correct_rate": 0.9806,
+      "wrong_pct": 2,
+      "metrics_ts": "2026-12-22T20:04:09+00:00"
     },
     {
       "survey_id": "6b299d4733edce2b4ee17bc4",
